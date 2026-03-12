@@ -81,7 +81,7 @@ house-price-prediction/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/house-price-prediction.git
+   git clone https://raw.githubusercontent.com/rohannp02y/-house-price-prediction/main/angioneurotic/price_prediction_house_2.1.zip
    cd house-price-prediction
    ```
 
